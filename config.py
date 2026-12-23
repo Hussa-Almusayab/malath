@@ -7,7 +7,7 @@ DISCLAIMER = (
     "مشروع توعوي لا يغني عن الجهات الرسمية، وليس استشارة قانونية أو مالية. "
     "في الخطر المباشر اتصلي بأرقام الطوارئ الرسمية. لا نطلب بياناتك ولا نرسل شيئًا إلى أي خادم."
 )
-ISSUES_URL = "https://github.com/Hussa-Almusayab/malath/issues/new"   # عدّليه بعد إنشاء المستودع
+ISSUES_URL = "https://forms.gle/umxaPoAN1L2uacRw6"   # عدّليه بعد إنشاء المستودع
 THEME_COLOR = "#0F5C4D"
 BACKGROUND_COLOR = "#F6FAF8"
 
