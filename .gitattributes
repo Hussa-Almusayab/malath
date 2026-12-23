@@ -1,0 +1,4 @@
+# Keep line endings identical on Windows and Linux so that `python tools/build.py --check` passes in CI.
+* text=auto eol=lf
+*.png binary
+*.jpg binary

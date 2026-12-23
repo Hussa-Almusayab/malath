@@ -1,0 +1,8 @@
+{
+  "name": "malath-site-tests",
+  "private": true,
+  "version": "0.1.0",
+  "description": "JS tests for the static site (run with: npm test)",
+  "scripts": { "test": "node --test tests/js/*.test.js" },
+  "devDependencies": { "jsdom": "^24.0.0" }
+}

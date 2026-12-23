@@ -1,0 +1,2 @@
+# The site itself has no Python dependencies. Tools use only the standard library,
+# except tools/make_assets.py (Pillow, NumPy, SciPy) - see requirements-dev.txt.
