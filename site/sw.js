@@ -1,5 +1,5 @@
 /* Offline-first service worker. The cache name changes whenever content or code changes. */
-var CACHE = 'app-9c57ecb9cc';
+var CACHE = 'app-39ed46b85b';
 var ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'data/content.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon-32.png', 'icons/apple-touch-180.png',
   'brand/logo-icon.png', 'brand/logo-full.png', 'brand/lantern-smile.png', 'brand/lantern-proud.png',
