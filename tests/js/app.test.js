@@ -31,7 +31,14 @@ test('every rescue path ends in a result with immediate steps', async () => {
 });
 
 test('unverified official references show a warning badge', async () => {
-  const dom = await boot();
+  const data = bundle();
+  const flow = data.rescue.find((f) => f.id === 'account_hacked');
+  flow.nodes.r_bank.references.push({
+    name: 'جهة تجريبية قيد التوثيق',
+    kind: 'official',
+    verified: false
+  });
+  const dom = await boot({ bundle: data });
   go(dom, '#/rescue/account_hacked/r_bank');
   assert.ok(text(dom).includes('تحقق من الموقع الرسمي'));
 });
