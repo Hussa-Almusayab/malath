@@ -155,9 +155,9 @@
   function emptyStore() { return { v: 1, profiles: [] }; }
   function cleanName(raw) {
     var n = String(raw || '').replace(/\s+/g, ' ').trim();
-    if (!n) return { error: 'اكتبي اسمًا للفانوس.' };
+    if (!n) return { error: 'اكتب اسمًا للفانوس.' };
     if (n.length > NAME_MAX) return { error: 'الاسم طويل: حتى ' + NAME_MAX + ' حرفًا.' };
-    if (n.split(' ').length > 2) return { error: 'اكتبي الاسم الأول أو لقبًا فقط، دون الاسم الكامل.' };
+    if (n.split(' ').length > 2) return { error: 'اكتب الاسم الأول أو لقبًا فقط، دون الاسم الكامل.' };
     if (!/^[\u0600-\u06FFA-Za-z0-9 ]+$/.test(n)) return { error: 'استخدمي حروفًا وأرقامًا فقط.' };
     return { value: n };
   }
@@ -504,7 +504,7 @@ else nodes.push(guide(MOOD_SAY[mood], mood));
     ];
     if (isHttps(DATA.meta.issues_url)) {
       nodes.push(h('h2', { text: 'اقتراح أو تصحيح' }),
-        h('p', {}, [h('a', { href: DATA.meta.issues_url, rel: 'noopener noreferrer', target: '_blank', text: 'اكتبي لنا ملاحظتك' })]));
+        h('p', {}, [h('a', { href: DATA.meta.issues_url, rel: 'noopener noreferrer', target: '_blank', text: 'اكتب لنا ملاحظتك' })]));
     }
     view('عن المشروع', nodes, 'about');
   }
